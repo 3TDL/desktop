@@ -2,26 +2,26 @@
 
 统一客户端「3TDL」用于进入 3TDL 的两个产品：**一次登录，进入晶格与智铸。**
 
-当前版本：**1.0.13**
+当前版本：**1.0.16**
 
 本仓库是桌面客户端的公开介绍门面，并托管官方安装包与版本说明。**不包含**产品商业源码，也不提供从源码编译客户端的说明。这不是开源项目。
 
-## 下载 1.0.13
+## 下载 1.0.16
 
 | 平台 | 安装包 | GitHub Release | 官方源 |
 | :--- | :--- | :--- | :--- |
-| macOS Apple 芯片 | `3TDL-1.0.13-arm64.dmg` | [下载](https://github.com/3TDL/desktop/releases/download/v1.0.13/3TDL-1.0.13-arm64.dmg) | [下载](https://dl.3tdl.top/3TDL-1.0.13-arm64.dmg) |
-| Windows x64 便携版 | `3TDL-1.0.13.exe` | [下载](https://github.com/3TDL/desktop/releases/download/v1.0.13/3TDL-1.0.13.exe) | [下载](https://dl.3tdl.top/3TDL-1.0.13.exe) |
+| macOS Apple 芯片 | `3TDL-1.0.16-arm64.dmg` | [下载](https://github.com/3TDL/desktop/releases/download/v1.0.16/3TDL-1.0.16-arm64.dmg) | [下载](https://dl.3tdl.top/3TDL-1.0.16-arm64.dmg) |
+| Windows x64 便携版 | `3TDL-1.0.16.exe` | [下载](https://github.com/3TDL/desktop/releases/download/v1.0.16/3TDL-1.0.16.exe) | [下载](https://dl.3tdl.top/3TDL-1.0.16.exe) |
 
-- 版本说明与校验：[GitHub Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.0.13)
+- 版本说明与校验：[GitHub Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16)
 - 官网客户端页：[https://www.3tdl.cn/client/](https://www.3tdl.cn/client/)
 - 官方版本源：[https://dl.3tdl.top/latest.json](https://dl.3tdl.top/latest.json)
 - **安装后，自动更新仍走官方源 `https://dl.3tdl.top`，不以 GitHub Releases 作为自动更新源。**
 
-SHA-256（与 [Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.0.13) 公布值一致）：
+SHA-256（与 [Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16) 公布值一致）：
 
-- `3TDL-1.0.13-arm64.dmg`：`4a19ffe75945e0db41863577aa771b81d350bfaba7d7c893ad6f1d820f5d2277`
-- `3TDL-1.0.13.exe`：`6b39d6804e11aec88d0a7a701d86e6435414d1b55db372a293e67509643e1a37`
+- `3TDL-1.0.16-arm64.dmg`：`f12e77c97fcaabf5cf40e329597539a8edb24838f51f6f61e4e04f17c4847a60`
+- `3TDL-1.0.16.exe`：`75b681bba9155ee78b3f7cfa149361d5b4790a84bfa74a3eaf9176454f1129b4`
 
 公开分发需要代码签名与 macOS 公证。**当前构建尚未完成签名与公证**，首次打开可能被系统拦截——请在系统提示中允许打开。不要将尚未完成的签名理解为已经签好。
 
@@ -52,7 +52,7 @@ SHA-256（与 [Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.
 
 - 官网：[https://www.3tdl.cn/](https://www.3tdl.cn/)（English：[https://www.3tdl.cn/en/](https://www.3tdl.cn/en/)）
 - 客户端页：[https://www.3tdl.cn/client/](https://www.3tdl.cn/client/)
-- 下载：[GitHub Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.0.13) · [https://dl.3tdl.top](https://dl.3tdl.top)
+- 下载：[GitHub Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16) · [https://dl.3tdl.top](https://dl.3tdl.top)
 - [LATTICE（晶格）](https://github.com/3TDL/lattice)
 - [FORGE（智铸）](https://github.com/3TDL/forge)
 - 联系：见[官网联系页](https://www.3tdl.cn/contact/)；微信 `T3DLVision`
@@ -67,26 +67,26 @@ SHA-256（与 [Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.
 
 The unified desktop client “3TDL” is how you enter 3TDL’s two products: **one login into Lattice and Forge.**
 
-Current version: **1.0.13**
+Current version: **1.0.16**
 
 This repository is a public introduction facade and hosts official installers and release notes. It does **not** include commercial source code and does not provide instructions for building the client from source. This is not an open-source project.
 
-## Download 1.0.13
+## Download 1.0.16
 
 | Platform | Installer | GitHub Release | Official source |
 | :--- | :--- | :--- | :--- |
-| macOS Apple silicon | `3TDL-1.0.13-arm64.dmg` | [Download](https://github.com/3TDL/desktop/releases/download/v1.0.13/3TDL-1.0.13-arm64.dmg) | [Download](https://dl.3tdl.top/3TDL-1.0.13-arm64.dmg) |
-| Windows x64 portable | `3TDL-1.0.13.exe` | [Download](https://github.com/3TDL/desktop/releases/download/v1.0.13/3TDL-1.0.13.exe) | [Download](https://dl.3tdl.top/3TDL-1.0.13.exe) |
+| macOS Apple silicon | `3TDL-1.0.16-arm64.dmg` | [Download](https://github.com/3TDL/desktop/releases/download/v1.0.16/3TDL-1.0.16-arm64.dmg) | [Download](https://dl.3tdl.top/3TDL-1.0.16-arm64.dmg) |
+| Windows x64 portable | `3TDL-1.0.16.exe` | [Download](https://github.com/3TDL/desktop/releases/download/v1.0.16/3TDL-1.0.16.exe) | [Download](https://dl.3tdl.top/3TDL-1.0.16.exe) |
 
-- Release notes and checksums: [GitHub Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.0.13)
+- Release notes and checksums: [GitHub Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16)
 - Official client page: [https://www.3tdl.cn/en/client/](https://www.3tdl.cn/en/client/)
 - Official version feed: [https://dl.3tdl.top/latest.json](https://dl.3tdl.top/latest.json)
 - **After install, auto-update still uses the official source `https://dl.3tdl.top`, not GitHub Releases.**
 
-SHA-256 (as published on [Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.0.13)):
+SHA-256 (as published on [Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16)):
 
-- `3TDL-1.0.13-arm64.dmg`: `4a19ffe75945e0db41863577aa771b81d350bfaba7d7c893ad6f1d820f5d2277`
-- `3TDL-1.0.13.exe`: `6b39d6804e11aec88d0a7a701d86e6435414d1b55db372a293e67509643e1a37`
+- `3TDL-1.0.16-arm64.dmg`: `f12e77c97fcaabf5cf40e329597539a8edb24838f51f6f61e4e04f17c4847a60`
+- `3TDL-1.0.16.exe`: `75b681bba9155ee78b3f7cfa149361d5b4790a84bfa74a3eaf9176454f1129b4`
 
 Public distribution needs code signing and macOS notarization. **Current builds are not yet signed or notarized**, so the OS may block the first launch — allow it in system prompts. Do not treat an unsigned build as signed.
 
@@ -117,7 +117,7 @@ Both products support private deployment, and source-code filing may be arranged
 
 - Official site: [https://www.3tdl.cn/en/](https://www.3tdl.cn/en/) (Chinese: [https://www.3tdl.cn/](https://www.3tdl.cn/))
 - Client page: [https://www.3tdl.cn/en/client/](https://www.3tdl.cn/en/client/)
-- Downloads: [GitHub Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.0.13) · [https://dl.3tdl.top](https://dl.3tdl.top)
+- Downloads: [GitHub Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16) · [https://dl.3tdl.top](https://dl.3tdl.top)
 - [LATTICE](https://github.com/3TDL/lattice)
 - [FORGE](https://github.com/3TDL/forge)
 - Contact: the [contact page](https://www.3tdl.cn/en/contact/); WeChat `T3DLVision`
