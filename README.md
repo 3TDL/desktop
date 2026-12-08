@@ -2,28 +2,34 @@
 
 统一客户端「3TDL」用于进入 3TDL 的两个产品：**一次登录，进入晶格与智铸。**
 
-当前版本：**1.0.16**
+当前版本：桌面 **1.0.20**，安卓 **1.0.2**
 
 本仓库是桌面客户端的公开介绍门面，并托管官方安装包与版本说明。**不包含**产品商业源码，也不提供从源码编译客户端的说明。这不是开源项目。
 
-## 下载 1.0.16
+## 下载
+
+桌面 **1.0.20**，安卓 **1.0.2**。安卓安装包单独发布，不跟随桌面版本号。
 
 | 平台 | 安装包 | GitHub Release | 官方源 |
 | :--- | :--- | :--- | :--- |
-| macOS Apple 芯片 | `3TDL-1.0.16-arm64.dmg` | [下载](https://github.com/3TDL/desktop/releases/download/v1.0.16/3TDL-1.0.16-arm64.dmg) | [下载](https://dl.3tdl.top/3TDL-1.0.16-arm64.dmg) |
-| Windows x64 便携版 | `3TDL-1.0.16.exe` | [下载](https://github.com/3TDL/desktop/releases/download/v1.0.16/3TDL-1.0.16.exe) | [下载](https://dl.3tdl.top/3TDL-1.0.16.exe) |
+| macOS Apple 芯片 | `3TDL-1.0.20-arm64.dmg` | [下载](https://github.com/3TDL/desktop/releases/download/v1.0.20/3TDL-1.0.20-arm64.dmg) | [下载](https://dl.3tdl.top/3TDL-1.0.20-arm64.dmg) |
+| Windows x64 便携版 | `3TDL-1.0.20.exe` | [下载](https://github.com/3TDL/desktop/releases/download/v1.0.20/3TDL-1.0.20.exe) | [下载](https://dl.3tdl.top/3TDL-1.0.20.exe) |
+| Android | `3TDL-1.0.2.apk` | [下载](https://github.com/3TDL/desktop/releases/download/v1.0.20/3TDL-1.0.2.apk) | [下载](https://dl.3tdl.top/3TDL-1.0.2.apk) |
 
-- 版本说明与校验：[GitHub Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16)
+- 版本说明与校验：[GitHub Release v1.0.20](https://github.com/3TDL/desktop/releases/tag/v1.0.20)
 - 官网客户端页：[https://www.3tdl.cn/client/](https://www.3tdl.cn/client/)
 - 官方版本源：[https://dl.3tdl.top/latest.json](https://dl.3tdl.top/latest.json)
-- **安装后，自动更新仍走官方源 `https://dl.3tdl.top`，不以 GitHub Releases 作为自动更新源。**
+- **安装后，桌面自动更新仍走官方源 `https://dl.3tdl.top`，不以 GitHub Releases 作为自动更新源。安卓不走桌面自动更新，请重新下载安装包。**
 
-SHA-256（与 [Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16) 公布值一致）：
+SHA-256（与 [Release v1.0.20](https://github.com/3TDL/desktop/releases/tag/v1.0.20) 公布值一致）：
 
-- `3TDL-1.0.16-arm64.dmg`：`f12e77c97fcaabf5cf40e329597539a8edb24838f51f6f61e4e04f17c4847a60`
-- `3TDL-1.0.16.exe`：`75b681bba9155ee78b3f7cfa149361d5b4790a84bfa74a3eaf9176454f1129b4`
+- `3TDL-1.0.20-arm64.dmg`：`4e2ee4825e7cf2778a46eafa8e393d85e25ea66fa98ac9300e3a9ece3bd390ae`
+- `3TDL-1.0.20.exe`：`2bae6d9fd88b86fdbb58ca8c5d237b512386b9bf1e5fdabded040b28906253c0`
+- `3TDL-1.0.2.apk`：`213475a0eaf0f93ec11b01c77e87fae53aea709793d0f88200273016324e767d`
 
-公开分发需要代码签名与 macOS 公证。**当前构建尚未完成签名与公证**，首次打开可能被系统拦截——请在系统提示中允许打开。不要将尚未完成的签名理解为已经签好。
+公开分发需要代码签名与 macOS 公证。**当前桌面构建尚未完成签名与公证**，首次打开可能被系统拦截——请在系统提示中允许打开。不要将尚未完成的签名理解为已经签好。
+
+安卓安装包使用发布证书签名，不经过应用商店。首次安装时，请在系统提示中允许浏览器安装应用。以后覆盖安装必须使用同一份发布证书。
 
 ## 一个客户端，两个产品
 
@@ -52,7 +58,7 @@ SHA-256（与 [Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.
 
 - 官网：[https://www.3tdl.cn/](https://www.3tdl.cn/)（English：[https://www.3tdl.cn/en/](https://www.3tdl.cn/en/)）
 - 客户端页：[https://www.3tdl.cn/client/](https://www.3tdl.cn/client/)
-- 下载：[GitHub Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16) · [https://dl.3tdl.top](https://dl.3tdl.top)
+- 下载：[GitHub Release v1.0.20](https://github.com/3TDL/desktop/releases/tag/v1.0.20) · [https://dl.3tdl.top](https://dl.3tdl.top)
 - [LATTICE（晶格）](https://github.com/3TDL/lattice)
 - [FORGE（智铸）](https://github.com/3TDL/forge)
 - 联系：见[官网联系页](https://www.3tdl.cn/contact/)；微信 `T3DLVision`
@@ -67,28 +73,34 @@ SHA-256（与 [Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.
 
 The unified desktop client “3TDL” is how you enter 3TDL’s two products: **one login into Lattice and Forge.**
 
-Current version: **1.0.16**
+Current version: desktop **1.0.20**, Android **1.0.2**
 
 This repository is a public introduction facade and hosts official installers and release notes. It does **not** include commercial source code and does not provide instructions for building the client from source. This is not an open-source project.
 
-## Download 1.0.16
+## Download
+
+Desktop **1.0.20**, Android **1.0.2**. The Android package is published separately and does not follow the desktop version number.
 
 | Platform | Installer | GitHub Release | Official source |
 | :--- | :--- | :--- | :--- |
-| macOS Apple silicon | `3TDL-1.0.16-arm64.dmg` | [Download](https://github.com/3TDL/desktop/releases/download/v1.0.16/3TDL-1.0.16-arm64.dmg) | [Download](https://dl.3tdl.top/3TDL-1.0.16-arm64.dmg) |
-| Windows x64 portable | `3TDL-1.0.16.exe` | [Download](https://github.com/3TDL/desktop/releases/download/v1.0.16/3TDL-1.0.16.exe) | [Download](https://dl.3tdl.top/3TDL-1.0.16.exe) |
+| macOS Apple silicon | `3TDL-1.0.20-arm64.dmg` | [Download](https://github.com/3TDL/desktop/releases/download/v1.0.20/3TDL-1.0.20-arm64.dmg) | [Download](https://dl.3tdl.top/3TDL-1.0.20-arm64.dmg) |
+| Windows x64 portable | `3TDL-1.0.20.exe` | [Download](https://github.com/3TDL/desktop/releases/download/v1.0.20/3TDL-1.0.20.exe) | [Download](https://dl.3tdl.top/3TDL-1.0.20.exe) |
+| Android | `3TDL-1.0.2.apk` | [Download](https://github.com/3TDL/desktop/releases/download/v1.0.20/3TDL-1.0.2.apk) | [Download](https://dl.3tdl.top/3TDL-1.0.2.apk) |
 
-- Release notes and checksums: [GitHub Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16)
+- Release notes and checksums: [GitHub Release v1.0.20](https://github.com/3TDL/desktop/releases/tag/v1.0.20)
 - Official client page: [https://www.3tdl.cn/en/client/](https://www.3tdl.cn/en/client/)
 - Official version feed: [https://dl.3tdl.top/latest.json](https://dl.3tdl.top/latest.json)
-- **After install, auto-update still uses the official source `https://dl.3tdl.top`, not GitHub Releases.**
+- **After install, desktop auto-update still uses the official source `https://dl.3tdl.top`, not GitHub Releases. Android does not use desktop auto-update; download the package again.**
 
-SHA-256 (as published on [Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16)):
+SHA-256 (as published on [Release v1.0.20](https://github.com/3TDL/desktop/releases/tag/v1.0.20)):
 
-- `3TDL-1.0.16-arm64.dmg`: `f12e77c97fcaabf5cf40e329597539a8edb24838f51f6f61e4e04f17c4847a60`
-- `3TDL-1.0.16.exe`: `75b681bba9155ee78b3f7cfa149361d5b4790a84bfa74a3eaf9176454f1129b4`
+- `3TDL-1.0.20-arm64.dmg`: `4e2ee4825e7cf2778a46eafa8e393d85e25ea66fa98ac9300e3a9ece3bd390ae`
+- `3TDL-1.0.20.exe`: `2bae6d9fd88b86fdbb58ca8c5d237b512386b9bf1e5fdabded040b28906253c0`
+- `3TDL-1.0.2.apk`: `213475a0eaf0f93ec11b01c77e87fae53aea709793d0f88200273016324e767d`
 
-Public distribution needs code signing and macOS notarization. **Current builds are not yet signed or notarized**, so the OS may block the first launch — allow it in system prompts. Do not treat an unsigned build as signed.
+Public distribution needs code signing and macOS notarization. **Current desktop builds are not yet signed or notarized**, so the OS may block the first launch — allow it in system prompts. Do not treat an unsigned build as signed.
+
+The Android package is signed with the release certificate and is not distributed through an app store. On first install, allow the browser to install apps when Android asks. Later updates must use the same certificate.
 
 ## One client, two products
 
@@ -117,7 +129,7 @@ Both products support private deployment, and source-code filing may be arranged
 
 - Official site: [https://www.3tdl.cn/en/](https://www.3tdl.cn/en/) (Chinese: [https://www.3tdl.cn/](https://www.3tdl.cn/))
 - Client page: [https://www.3tdl.cn/en/client/](https://www.3tdl.cn/en/client/)
-- Downloads: [GitHub Release v1.0.16](https://github.com/3TDL/desktop/releases/tag/v1.0.16) · [https://dl.3tdl.top](https://dl.3tdl.top)
+- Downloads: [GitHub Release v1.0.20](https://github.com/3TDL/desktop/releases/tag/v1.0.20) · [https://dl.3tdl.top](https://dl.3tdl.top)
 - [LATTICE](https://github.com/3TDL/lattice)
 - [FORGE](https://github.com/3TDL/forge)
 - Contact: the [contact page](https://www.3tdl.cn/en/contact/); WeChat `T3DLVision`
